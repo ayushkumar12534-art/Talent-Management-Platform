@@ -1,0 +1,7 @@
+streamlit>=1.36
+pandas
+plotly
+pdfplumber
+python-docx
+reportlab
+google-genai
